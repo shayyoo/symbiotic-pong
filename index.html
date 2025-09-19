@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Symbiotic Pong</title>
+
+    <!-- Custom font -->
+    <style>
+    @font-face {
+        font-family: 'MyCustomFont';
+        src: url('fonts/MyFont.ttf') format('truetype');
+    }
+
+    body {
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        background-color: #c0fc5c;
+        font-family: 'MyCustomFont', sans-serif;
+    }
+
+    h1 {
+        font-family: 'MyCustomFont', sans-serif;
+        font-size: 64px;
+        margin: 20px 0;
+        color: #000000;
+        text-align: center;
+    }
+
+    canvas {
+        border: 2px solid #000000;
+    }
+
+    p {
+        margin-top: 10px;
+        font-size: 16px;
+    }
+    </style>
+</head>
+<body>
+    <h1>SYMBIOTIC PONG</h1>
+    <canvas></canvas>
+    <p>Use Up/Down arrows or W/S to control the left paddle. On mobile, touch above or below the paddle to move it.</p>
+
+    <script src="script.js"></script>
+</body>
+</html>
